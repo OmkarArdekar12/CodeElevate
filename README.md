@@ -1089,6 +1089,11 @@
 │   ├── 📁 reports
 │   │   ├── 📁 lighthouse-report
 │   │   │   └── index.html
+│   │   ├── 📁 metrics
+│   │   │   ├── 📁 screenshots
+│   │   │   │   ├── image1.png
+│   │   │   │   └── image2.png
+│   │   │   └── caching.md
 │   │   ├── lighthouseAuditSummary.png
 │   │   ├── lighthousePerformanceMetrics.png
 │   │   └── LighthouseReport.pdf
