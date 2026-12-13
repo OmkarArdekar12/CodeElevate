@@ -715,7 +715,7 @@
         <div class="max-w-xl mb-10 reveal">
           <h2 class="font-display font-semibold text-3xl mb-3">Architecture</h2>
           <h4 class="font-display font-semibold text-xl mb-3">
-            Architecture, database &amp; feature flows.
+            Architecture, database, Optimizations &amp; feature flows.
           </h4>
           <p class="text-slate-400">
             Every core system is diagrammed end to end.
@@ -723,7 +723,8 @@
         </div>
 
         <div class="tabbar flex flex-wrap border-b border-slate-800 mb-6">
-          <button class="tab active" data-tab="arch">Architecture</button>
+          <button class="tab active" data-tab="arch">Architecture & Design</button>
+          <button class="tab" data-tab="opt">Optimizations & Metrics</button>
           <button class="tab" data-tab="flows">Feature Flows</button>
           <button class="tab" data-tab="works">Work Flows</button>
         </div>
@@ -760,6 +761,27 @@
                 class="px-4 py-3 text-xs font-mono text-center text-slate-500 border-t border-slate-800"
               >
                 Database Structure Design
+              </figcaption>
+            </figure>
+          </div>
+        </div>
+
+        <div class="tabpanel" data-panel="opt">
+          <div class="grid md:grid-cols-2 gap-5">
+            <figure
+              class="rounded-xl border border-slate-800 overflow-hidden bg-slate-950 reveal"
+            >
+              <div class="diagram-box">
+                <img
+                  src="./docs/twoLayerCaching.png"
+                  alt="CodeElevate intelligent 2-Layer caching system optimizations and metrics"
+                  loading="lazy"
+                />
+              </div>
+              <figcaption
+                class="px-4 py-3 text-xs font-mono text-center text-slate-500 border-t border-slate-800"
+              >
+                Intelligent 2-Layer Caching System
               </figcaption>
             </figure>
           </div>
