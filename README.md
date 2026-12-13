@@ -679,7 +679,8 @@
 │   │   │   │   ├── oldMongodbDatabaseStructure.png
 │   │   │   │   ├── oldDatabaseDesign.drawio
 │   │   │   │   ├── prevCodeElevateSystemArchitecture.png
-│   │   │   │   └── prevMongodbDatabaseStructure.png
+│   │   │   │   ├── prevMongodbDatabaseStructure.png
+│   │   │   │   └── twoLayerCaching.png
 │   │   │   ├── 📁 reports
 │   │   │   │   ├── 📁 lighthouse-report
 │   │   │   │   │   └── index.html
@@ -977,7 +978,8 @@
 │   │   ├── prevCodeElevateArchitecture.png
 │   │   ├── prevDatabaseDesign.drawio
 │   │   ├── prevMongodbDatabaseStructure.png
-│   │   └── prevPrevMongodbDatabaseStructure.png
+│   │   ├── prevPrevMongodbDatabaseStructure.png
+│   │   └── twoLayerCaching.png
 │   ├── 📁 seo
 │   │   ├── bingSitemap.png
 │   │   ├── bingURLInspection.png
@@ -1092,7 +1094,8 @@
 │   │   ├── 📁 metrics
 │   │   │   ├── 📁 screenshots
 │   │   │   │   ├── image1.png
-│   │   │   │   └── image2.png
+│   │   │   │   ├── image2.png
+│   │   │   │   └── twoLayerCaching.png
 │   │   │   └── caching.md
 │   │   ├── lighthouseAuditSummary.png
 │   │   ├── lighthousePerformanceMetrics.png
