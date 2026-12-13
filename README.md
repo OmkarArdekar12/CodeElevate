@@ -51,7 +51,7 @@
 <div id="codeelevate-description">
   <h2><a href="#readme-index">CodeElevate - Elevate Your Coding Journey.</a></h2>
   <h3>CodeElevate is a robust, scalable, and dynamic coder community platform built to empower competitive programmers, software developers, students, learners, and professionals.<br/>
-  The platform provides an all-in-one ecosystem featuring integrated coding and development statistics across multiple platforms, a community-driven and category-based ranking system, a real-time messaging system with online user detection and image messaging, a user connection system, post sharing and engagement with optimistic UI updates, personalized profiles with an advanced profile management system, a notification system, and search and filter functionality. It incorporates secure multi-factor authentication (MFA) and authorization mechanisms, including two-factor authentication (2FA) using Time-Based One-Time Password (TOTP), QR-code based enrollment, and secure email OTP-based 2FA reset and recovery. The system is powered by seamless and optimized backend and frontend pipelines with structured database and cloud storage integration, intelligent caching system, along with performance and SEO optimization. Built using an MVC architecture with modular REST APIs, authentication, authorization, validation, and centralized error-handling layers for a scalable and maintainable codebase, the platform ensures production-grade, performance-driven reliability, efficient API usage, and enhanced scalability. It achieves top Google search visibility through its SEO-optimized architecture. It also features interactive custom 3D models, smooth animations, interactive 3D animations, and a modern, fully responsive UI/UX design.<br/>
+  The platform provides an all-in-one ecosystem featuring integrated coding (competitive programming and development) statistics across multiple platforms, a community-driven and category-based ranking system, a real-time messaging system with online user detection and image messaging, a user connection system, post sharing and engagement with optimistic UI updates, personalized profiles with an advanced profile management system, a notification system, and search and filter functionality. It incorporates secure multi-factor authentication (MFA) and authorization mechanisms, including two-factor authentication (2FA) using Time-Based One-Time Password (TOTP), QR-code based enrollment, and secure email OTP-based 2FA reset and recovery. The system features optimized backend and frontend pipelines, structured database and cloud storage integration, and an intelligent caching system (two-layer caching system with TTL-based expiration), alongside comprehensive performance and SEO optimization. The MongoDB-backed caching system reduced response times by 90.90% (from 9.04s to 823ms), minimizing redundant external API calls and improving backend scalability. Built using an MVC architecture with modular REST APIs, authentication, authorization, validation, and centralized error-handling layers, the platform ensures production-grade reliability, efficient API usage, and maintainability. The backend comprises 9 API modules with 45+ REST endpoints, all tested using Postman to ensure reliable platform functionality. It achieves #1 Google Search rankings for target queries, generating 1.1K+ search impressions, 120+ organic clicks, and a 10.7% average CTR. It also achieves Lighthouse scores of 98/100 Performance, 96/100 Accessibility, 100/100 Best Practices, and 100/100 SEO. Additionally, the platform features interactive custom 3D models, smooth animations, and a modern, fully responsive UI/UX design.<br/>
   The goal is to foster growth, collaboration, and innovation among coders worldwide.</h3>
 </div>
 
@@ -250,6 +250,7 @@
       <li><a href="#technologies-used">Technologies Used / Tech Stack</a></li>
       <li><a href="#system-architecture">System Architecture of CodeElevate</a></li>
       <li><a href="#database-design">CodeElevate Database Design</a></li>
+      <li><a href="#optimization">Optimizations & Metrics</a></li>
       <li><a href="#folder-file-structure">Folders and Files Structure</a>
       <ul type="disc">
         <li><a href="#overview-folder-file-structure">Overview of Folders and Files Structure</a></li>
@@ -260,8 +261,7 @@
       <li><a href="#installation">Installation</a></li>
       <li><a href="#diagrams">Structure Flow Diagrams, Web Performance & SEO Visibility</a></li>
       <li><a href="#preview">Features Preview</a></li>
-      <li><a href="#reports">Audit & Performance Reports</a></li>
-      <li><a href="#github-pages">Project Portal</a></li>
+      <li><a href="#reports">Project Portal, Audit & Performance Reports</a></li>
       <li><a href="#license">License</a></li>
       <li><a href="#author">Author</a></li>
     </ol>
@@ -272,8 +272,8 @@
 
 <div>
   <h2 id="overview"><a href="#readme-index">Overview 🖥️</a></h2>
-  <h3>CodeElevate is a robust, scalable, and dynamic coder community platform built to empower competitive programmers, software developers, students, learners, and professionals. <br/>
-  The platform provides an all-in-one ecosystem featuring integrated coding and development statistics across multiple platforms, a community-driven and category-based ranking system, a real-time messaging system with online user detection and image messaging, a user connection system, post sharing and engagement with optimistic UI updates, personalized profiles with an advanced profile management system, a notification system, and search and filter functionality. It incorporates secure multi-factor authentication (MFA) and authorization mechanisms, including two-factor authentication (2FA) using Time-Based One-Time Password (TOTP), QR-code based enrollment, and secure email OTP-based 2FA reset and recovery. The system is powered by seamless and optimized backend and frontend pipelines with structured database and cloud storage integration, intelligent caching system, along with performance and SEO optimization. Built using an MVC architecture with modular REST APIs, authentication, authorization, validation, and centralized error-handling layers for a scalable and maintainable codebase, the platform ensures production-grade, performance-driven reliability, efficient API usage, and enhanced scalability. It achieves top Google search visibility through its SEO-optimized architecture. It also features interactive custom 3D models, smooth animations, interactive 3D animations, and a modern, fully responsive UI/UX design. <br/>
+  <h3>CodeElevate is a robust, scalable, and dynamic coder community platform built to empower competitive programmers, software developers, students, learners, and professionals.<br/>
+  The platform provides an all-in-one ecosystem featuring integrated coding (competitive programming and development) statistics across multiple platforms, a community-driven and category-based ranking system, a real-time messaging system with online user detection and image messaging, a user connection system, post sharing and engagement with optimistic UI updates, personalized profiles with an advanced profile management system, a notification system, and search and filter functionality. It incorporates secure multi-factor authentication (MFA) and authorization mechanisms, including two-factor authentication (2FA) using Time-Based One-Time Password (TOTP), QR-code based enrollment, and secure email OTP-based 2FA reset and recovery. The system features optimized backend and frontend pipelines, structured database and cloud storage integration, and an intelligent caching system (two-layer caching system with TTL-based expiration), alongside comprehensive performance and SEO optimization. The MongoDB-backed caching system reduced response times by 90.90% (from 9.04s to 823ms), minimizing redundant external API calls and improving backend scalability. Built using an MVC architecture with modular REST APIs, authentication, authorization, validation, and centralized error-handling layers, the platform ensures production-grade reliability, efficient API usage, and maintainability. The backend comprises 9 API modules with 45+ REST endpoints, all tested using Postman to ensure reliable platform functionality. It achieves #1 Google Search rankings for target queries, generating 1.1K+ search impressions, 120+ organic clicks, and a 10.7% average CTR. It also achieves Lighthouse scores of 98/100 Performance, 96/100 Accessibility, 100/100 Best Practices, and 100/100 SEO. Additionally, the platform features interactive custom 3D models, smooth animations, and a modern, fully responsive UI/UX design.<br/>
   The goal is to foster growth, collaboration, and innovation among coders worldwide.</h3>
 </div>
 
@@ -575,6 +575,16 @@
 ---
 
 <div>
+  <h2 id="optimization"><a href="#readme-index">Optimizations & Metrics ⚡📘</a></h2>
+  <h3>Intelligent 2-Layer Caching System</h3>
+  <div width="90%" align="center">
+    <img src="./backend/src/lib/docs/twoLayerCaching.png" alt="Intelligent 2-Layer Caching System" width="100%" align="center" />
+  </div>
+</div>
+
+---
+
+<div>
   <h2 id="folder-file-structure"><a href="#readme-index">Folders & Files Structure 📂🗄️</a></h2>
   <h3 id="overview-folder-file-structure">Overview of Folders & Files Structure</h3>
 
@@ -673,7 +683,8 @@
 │   │   │   │   ├── codeElevateArchitecture.png
 │   │   │   │   ├── mongodbDatabaseStructure.png
 │   │   │   │   ├── prevCodeElevateArchitecture.png
-│   │   │   │   └── prevMongodbDatabaseStructure.png
+│   │   │   │   ├── prevMongodbDatabaseStructure.png
+│   │   │   │   └── twoLayerCaching.png
 │   │   │   ├── 📁 seo
 │   │   │   │   ├── bingSitemap.png
 │   │   │   │   ├── bingURLInspection.png
@@ -1161,6 +1172,12 @@ git push origin feature/your-feature-name
       </tr>
       <tr>
         <td width="90%" colspan="2" align="center">
+          <h3 align="center">Database Structure Design</h3>
+          <img src="./backend/src/lib/docs/twoLayerCaching.png" width="100%">
+        </td>
+      </tr>
+      <tr>
+        <td width="90%" colspan="2" align="center">
           <h3 align="center">Ranked #1 on Google Search with AI-Verified Detailed Information and strong SEO visibility</h3>
           <img src="./backend/src/lib/seo/seoAISearch.png" width="100%">
         </td>
@@ -1434,27 +1451,18 @@ git push origin feature/your-feature-name
 ---
 
 <div>
-  <h2 id="reports"><a href="#readme-index">Audit and Performance Reports 🧾</a></h2>
+  <h2 id="reports"><a href="#readme-index">Project Portal, Audit and Performance Reports 🧾</a></h2>
   <div>
+
+### Publicly hosted documentation and reports for CodeElevate, served via GitHub Pages. This portal consolidates performance audits, SEO validation, and system documentation in a single, accessible location.
+
+- ### [CodeElevate Project Portal](https://omkarardekar12.github.io/CodeElevate/)
 
 ### Verified and production-grade audit reports generated using industry-standard tools to evaluate web performance, accessibility, best practices, and SEO on the live CodeElevate application.
 
 - ### [CodeElevate Application Live Production Level Lighthouse Performance Report](https://omkarardekar12.github.io/CodeElevate/reports/lighthouse-report/)
 
 - ### [Lighthouse Performance Report (PDF)](https://omkarardekar12.github.io/CodeElevate/reports/LighthouseReport.pdf)
-
-  </div>
-</div>
-
----
-
-<div>
-  <h2 id="github-pages"><a href="#readme-index">Project Portal 📘</a></h2>
-  <div>
-
-### Publicly hosted documentation and reports for CodeElevate, served via GitHub Pages. This portal consolidates performance audits, SEO validation, and system documentation in a single, accessible location.
-
-- ### [CodeElevate Project Portal](https://omkarardekar12.github.io/CodeElevate/)
 
   </div>
 </div>
