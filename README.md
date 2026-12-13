@@ -576,8 +576,8 @@
 
 <div>
   <h2 id="optimization"><a href="#readme-index">Optimizations & Metrics ⚡📘</a></h2>
-  <h3>Intelligent 2-Layer Caching System</h3>
   <div width="90%" align="center">
+    <h3>Intelligent 2-Layer Caching System</h3>
     <img src="./backend/src/lib/docs/twoLayerCaching.png" alt="Intelligent 2-Layer Caching System" width="100%" align="center" />
   </div>
 </div>
@@ -1172,7 +1172,7 @@ git push origin feature/your-feature-name
       </tr>
       <tr>
         <td width="90%" colspan="2" align="center">
-          <h3 align="center">Database Structure Design</h3>
+          <h3 align="center">Intelligent 2-Layer Caching System</h3>
           <img src="./backend/src/lib/docs/twoLayerCaching.png" width="100%">
         </td>
       </tr>
