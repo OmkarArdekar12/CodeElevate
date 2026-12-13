@@ -60,3 +60,5 @@ Improvement (%) = ((Original Time - Cached Time) / Original Time) * 100
 ![API response times](./screenshots/image1.png)
 
 ![API response times](./screenshots/image2.png)
+
+![API response times](./screenshots/two-layer-caching.png)
