@@ -250,6 +250,7 @@
       <li><a href="#technologies-used">Technologies Used / Tech Stack</a></li>
       <li><a href="#system-architecture">System Architecture of CodeElevate</a></li>
       <li><a href="#database-design">CodeElevate Database Design</a></li>
+      <li><a href="#optimization">Optimizations & Metrics</a></li>
       <li><a href="#folder-file-structure">Folders and Files Structure</a>
       <ul type="disc">
         <li><a href="#overview-folder-file-structure">Overview of Folders and Files Structure</a></li>
@@ -260,8 +261,7 @@
       <li><a href="#installation">Installation</a></li>
       <li><a href="#diagrams">Structure Flow Diagrams, Web Performance & SEO Visibility</a></li>
       <li><a href="#preview">Features Preview</a></li>
-      <li><a href="#reports">Audit & Performance Reports</a></li>
-      <li><a href="#github-pages">Project Portal</a></li>
+      <li><a href="#reports">Project Portal, Audit & Performance Reports</a></li>
       <li><a href="#license">License</a></li>
       <li><a href="#author">Author</a></li>
     </ol>
@@ -569,6 +569,16 @@
   <h2 id="database-design"><a href="#readme-index">CodeElevate Database Design 💾🗃️</a></h2>
   <div width="90%" align="center">
     <img src="./backend/src/lib/docs/mongodbDatabaseStructure.png" alt="Database Structure Diagram" width="100%" align="center" />
+  </div>
+</div>
+
+---
+
+<div>
+  <h2 id="optimization"><a href="#readme-index">Optimizations & Metrics</a></h2>
+  <div width="90%" align="center">
+    <h3>Intelligent 2-Layer Caching System</h3>
+    <img src="./backend/src/lib/docs/twoLayerCaching.png" alt="Intelligent 2-Layer Caching System" width="100%" align="center" />
   </div>
 </div>
 
@@ -1344,6 +1354,12 @@ git push origin feature/your-feature-name
       </tr>
       <tr>
         <td width="90%" colspan="2" align="center">
+          <h3 align="center">Intelligent 2-Layer Caching System</h3>
+          <img src="./backend/src/lib/docs/twoLayerCaching.png" width="100%">
+        </td>
+      </tr>
+      <tr>
+        <td width="90%" colspan="2" align="center">
           <h3 align="center">Ranked #1 on Google Search with AI-Verified Detailed Information and strong SEO visibility</h3>
           <img src="./backend/src/lib/seo/seoAISearch.png" width="100%">
         </td>
@@ -1617,27 +1633,18 @@ git push origin feature/your-feature-name
 ---
 
 <div>
-  <h2 id="reports"><a href="#readme-index">Audit and Performance Reports 🧾</a></h2>
+  <h2 id="reports"><a href="#readme-index">Project Portal, Audit and Performance Reports 🧾</a></h2>
   <div>
+
+### Publicly hosted documentation and reports for CodeElevate, served via GitHub Pages. This portal consolidates performance audits, SEO validation, and system documentation in a single, accessible location.
+
+- ### [CodeElevate Project Portal](https://omkarardekar12.github.io/CodeElevate/)
 
 ### Verified and production-grade audit reports generated using industry-standard tools to evaluate web performance, accessibility, best practices, and SEO on the live CodeElevate application.
 
 - ### [CodeElevate Application Live Production Level Lighthouse Performance Report](https://omkarardekar12.github.io/CodeElevate/reports/lighthouse-report/)
 
 - ### [Lighthouse Performance Report (PDF)](https://omkarardekar12.github.io/CodeElevate/reports/LighthouseReport.pdf)
-
-  </div>
-</div>
-
----
-
-<div>
-  <h2 id="github-pages"><a href="#readme-index">Project Portal 📘</a></h2>
-  <div>
-
-### Publicly hosted documentation and reports for CodeElevate, served via GitHub Pages. This portal consolidates performance audits, SEO validation, and system documentation in a single, accessible location.
-
-- ### [CodeElevate Project Portal](https://omkarardekar12.github.io/CodeElevate/)
 
   </div>
 </div>
