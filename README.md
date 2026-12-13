@@ -575,7 +575,7 @@
 ---
 
 <div>
-  <h2 id="optimization"><a href="#readme-index">Optimizations & Metrics</a></h2>
+  <h2 id="optimization"><a href="#readme-index">Optimizations & Metrics ⚡📘</a></h2>
   <div width="90%" align="center">
     <h3>Intelligent 2-Layer Caching System</h3>
     <img src="./backend/src/lib/docs/twoLayerCaching.png" alt="Intelligent 2-Layer Caching System" width="100%" align="center" />
